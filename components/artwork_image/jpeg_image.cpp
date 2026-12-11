@@ -54,6 +54,10 @@ static jpeg_decoder_handle_t p4_jpeg_decoder() {
   return decoder;
 }
 
+static uint32_t align_up(uint32_t value, uint32_t alignment) {
+  return (value + alignment - 1) / alignment * alignment;
+}
+
 // Scratch belongs to one synchronous decode. Keeping the largest source image
 // here between tracks can retain several megabytes after the artwork changes.
 struct P4JpegWorkspace {
