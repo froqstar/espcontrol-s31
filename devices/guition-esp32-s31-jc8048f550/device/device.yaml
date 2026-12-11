@@ -22,8 +22,8 @@ esp32:
   framework:
     type: esp-idf
     # ESP32-S31 support first appears in ESP-IDF 6.1 tooling; the 5.5.x and
-    # 6.0 defaults do not know the esp32s31 target.
-    version: "6.1"
+    # 6.0 defaults do not know the esp32s31 target. Pin the 6.1 patch release.
+    version: "6.1.1"
     advanced:
       # The clock/cover-art display controller uses a deep ESPHome action chain.
       # Keep enough headroom for rapid presence-driven sleep/wake transitions;
